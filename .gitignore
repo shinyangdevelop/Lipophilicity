@@ -1,0 +1,5 @@
+input
+**/*.pkl
+**/*.h5
+영상
+result.csv

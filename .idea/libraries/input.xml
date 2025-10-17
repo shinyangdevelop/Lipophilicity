@@ -1,0 +1,35 @@
+<component name="libraryTable">
+  <library name="input">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/input/toxcast.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/qm7b.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/hiv.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/Bace_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/Sider_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/Lipophilicity_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/qm8.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/sider.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/BBBP_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/ESOL_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/FreeSolv_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/nci_df_revised.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/pcba.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/delaney-processed.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/FreeSolv.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/bbbp.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/desc.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/Clintox_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/Tox21_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/lipophilicity.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/nci_unique.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/Toxcast_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/ESOL.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/clintox.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/tox21.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/qm9.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

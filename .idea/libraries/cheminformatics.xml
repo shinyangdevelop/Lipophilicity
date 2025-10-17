@@ -1,0 +1,34 @@
+<component name="libraryTable">
+  <library name="cheminformatics">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/Lipophilicity_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/toxcast.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/delaney-processed.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/nci_df_revised.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/Tox21_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/sider.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/ESOL_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/BBBP_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/qm9.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/FreeSolv_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/Bace_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/qm8.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/Clintox_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/lipophilicity.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/Toxcast_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/bbbp.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/ESOL.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/desc.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/hiv.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/FreeSolv.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/pcba.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/clintox.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/Sider_Descriptors.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/tox21.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/qm7b.zip!/" />
+      <root url="jar://$PROJECT_DIR$/input/cheminformatics/nci_unique.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
